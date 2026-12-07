@@ -2,7 +2,7 @@
   "name": "personal-portfolio-app",
   "version": "1.0.0",
   "private": true,
-  "description": "Personal portfolio for a Lead Software Engineer with 6+ years across multiple industries.",
+  "description": "Personal portfolio for a Senior Software & AI Engineer with 7+ years across multiple industries.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

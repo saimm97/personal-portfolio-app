@@ -18,20 +18,20 @@ import {
 
 export const profile = {
   name: "Saim Malik",
-  title: "Senior Software Engineer & AI Engineer",
+  title: "Senior AI & Software Engineer",
   /** Short hero line — keep the full CV summary in `tagline` for meta/SEO. */
   heroLead:
-    "I build AI-powered SaaS and multi-tenant backends — and lead teams that ship investor-ready products.",
+    "I build production AI — LLM apps, RAG and multi-agent systems — on solid SaaS backends, and lead teams that ship investor-ready products.",
   tagline:
-    "Senior Software Engineer with 6+ years of experience building scalable SaaS platforms, AI-powered applications, and multi-tenant backend systems using Python, Django/FastAPI, React, Next.js, PostgreSQL, AWS, and GCP. Experienced in LLM-powered features, RAG assistants, AI agents, LangChain/LangGraph workflows, semantic search, and production-grade API systems. Built an AI-driven auditing platform that uncovered $40M+ in missed commissions and developed venture products from zero to launch for a European venture builder, including Kilow, a health app that raised $2.5M+. Led 10+ engineers across architecture, delivery, code reviews, CI/CD, and production reliability.",
+    "Senior Software & AI Engineer with 7+ years of experience building scalable SaaS platforms, AI-powered applications, and multi-tenant backend systems using Python, Django/FastAPI, React, Next.js, PostgreSQL, AWS, and GCP. Experienced in LLM-powered features, RAG assistants, AI agents, LangChain/LangGraph workflows, semantic search, and production-grade API systems. Built an AI-driven auditing platform that identified $40M+ in unpaid commissions and developed venture products from zero to launch for a European venture builder, including Kilow, a health app that raised $2.5M+. Led 10+ engineers across architecture, delivery, code reviews, CI/CD, and production reliability.",
   shortBio:
-    "I'm Saim Malik, a Senior Software Engineer & AI Engineer based in Lahore (GMT+5), available full-time as a remote contractor with overlap for US/EU hours. I build multi-tenant SaaS, LLM-powered features, and production-grade APIs end-to-end — Django, FastAPI, React/Next.js, React Native — and put RAG, agents, and LangChain/LangGraph workflows to work where they move the needle. I've led 10+ engineers, shipped venture products from zero to launch (including Kilow, which raised $2.5M+), and built an AI auditing platform that uncovered $40M+ in missed commissions.",
+    "I'm Saim Malik, a Senior Software Engineer & AI Engineer based in Lahore (GMT+5), open to remote senior/lead AI engineering roles (full-time or contract) and visa-sponsored roles in the UK, EU and UAE, with full UK-hours and US-morning overlap. I build multi-tenant SaaS, LLM-powered features, and production-grade APIs end-to-end — Django, FastAPI, React/Next.js, React Native — and put RAG, agents, and LangChain/LangGraph workflows to work where they move the needle. I've led 10+ engineers, shipped venture products from zero to launch (including Kilow, which raised $2.5M+), and built an AI auditing platform that identified $40M+ in unpaid commissions.",
   location: "Lahore, Pakistan (GMT+5)",
-  availability: "Available full-time as a remote contractor · Overlaps US/EU hours",
-  yearsOfExperience: 6,
+  availability: "Open to remote senior/lead AI roles (full-time or contract) · Visa-sponsored roles in UK, EU, UAE · UK hours + US mornings",
+  yearsOfExperience: 7,
   email: "saimmalik8397@gmail.com",
   phone: "+92 344 4411987",
-  resumeUrl: "/SaimMalik(SeniorSoftware&AIEngineer).pdf",
+  resumeUrl: "/Saim-Malik-Senior-Software-AI-Engineer-CV.pdf",
   calendlyUrl: "https://calendly.com/saimmalik8397/30min",
   avatarUrl: "/avatar.jpg",
   socials: {
@@ -53,8 +53,8 @@ export const navLinks = [
 ];
 
 export const stats: { label: string; value: string }[] = [
-  { label: "Revenue uncovered", value: "$40M+" },
-  { label: "Years of Experience", value: "6+" },
+  { label: "Unpaid commissions identified", value: "$40M+" },
+  { label: "Years of Experience", value: "7+" },
   { label: "Engineers Led", value: "10+" },
   { label: "Investment raised (Kilow)", value: "$2.5M+" },
 ];
@@ -121,8 +121,8 @@ export const industries: Industry[] = [
     name: "Revenue & Audit Intelligence",
     icon: BadgeDollarSign,
     description:
-      "Built AI auditing pipelines using record-matching logic to recover missed commissions and revenue leakage.",
-    highlights: ["$40M+ recovered", "MLS-to-parcel matching", "Decade of transaction data"],
+      "Built AI auditing pipelines using record-matching logic to identify unpaid commissions and revenue leakage.",
+    highlights: ["$40M+ identified", "MLS-to-parcel matching", "Decade of transaction data"],
   },
   {
     id: "devops-platform",
@@ -224,9 +224,9 @@ export const projects: Project[] = [
     name: "Neighborhoods.com — Real-Estate Data Platform",
     category: "Real Estate · Data Engineering · AI Audit",
     description:
-      "Distributed microservices-based data platform ingesting 100+ MLS feeds and public datasets into a Snowflake data warehouse. Large-scale ETL pipelines process millions of structured and semi-structured records; a property recommendation engine uses Neural Collaborative Filtering and item/user-based k-NN over implicit signals (views, saves, clicks, inquiries), with cold-start via onboarding interest profiles. An agent auditing pipeline analyzes a decade of transaction data using MLS-to-parcel linkage (ID, date-proximity, price-similarity) to detect unreported deal closures and recover $40M+ in unpaid commissions — with Django & FastAPI APIs, Celery + Redis async processing, multi-tenant RBAC, React dashboards, and Dockerized AWS deployments.",
+      "Distributed microservices-based data platform ingesting 100+ MLS feeds and public datasets into a Snowflake data warehouse. Large-scale ETL pipelines process millions of structured and semi-structured records; a property recommendation engine uses Neural Collaborative Filtering and item/user-based k-NN over implicit signals (views, saves, clicks, inquiries), with cold-start via onboarding interest profiles. An agent auditing pipeline analyzes a decade of transaction data using MLS-to-parcel linkage (ID, date-proximity, price-similarity) to detect unreported deal closures, identifying $40M+ in unpaid commissions — with Django & FastAPI APIs, Celery + Redis async processing, multi-tenant RBAC, React dashboards, and Dockerized AWS deployments.",
     impact: [
-      "$40M+ unpaid commissions recovered",
+      "$40M+ unpaid commissions identified",
       "100+ MLS & public feeds into Snowflake",
       "Collaborative filtering recommendation engine",
     ],
@@ -254,7 +254,7 @@ export const projects: Project[] = [
     link: "https://neighborhoods.com",
   },
   {
-    name: "AI Career Ops — LLM-Powered Job Discovery & Application System",
+    name: "HireJourney — LLM-Powered Job Discovery & Application System",
     category: "AI / ML · Career Tech · SaaS",
     description:
       "Building a multi-tenant platform that discovers, scores, and tailors job applications through an LLM-driven pipeline (discover → score → select → tailor → PDF), with per-tenant data isolation. Includes a multi-provider LLM abstraction layer with retry/fallback, credential validation, and JSON-schema-constrained outputs; a pluggable job-extractor system; AI CV-tailoring with SSE streaming; deep role evaluation (CV-to-requirement gap analysis, interview-prep); an extensive automated test suite; Docker Compose deployment; and evolving LangGraph orchestration with Postgres + pgvector for embedding-based candidate↔job matching.",
@@ -297,6 +297,68 @@ export const projects: Project[] = [
     industryIds: ["multi-tenant-saas", "devops-platform", "data-engineering"],
     link: "https://parkguard.com",
   },
+  {
+    name: "LeadPro — Lead Management & AI Matching Platform",
+    category: "AI / ML · Recruitment Tech · SaaS",
+    description:
+      "Lead and recruitment platform I personally architected and shipped (phase one) for business development teams, engineers and managers. Pulls jobs from Greenhouse, Lever and Ashby with eligibility filters, deduplication and freshness checks; ranks them with keyword matching plus embedding-based similarity that keeps working when the AI provider is down; and adds LLM-assisted CV analysis, role-based dashboards, Google Calendar OAuth and email workflows. A safety rule protects users from bad data: a job only closes after two complete feed scans miss it, and it reopens if it reappears.",
+    impact: [
+      "Personally architected & shipped phase one",
+      "Greenhouse, Lever & Ashby job ingestion",
+      "Jobs close only after two complete scans miss them",
+    ],
+    stack: [
+      "Python",
+      "FastAPI",
+      "Next.js",
+      "TypeScript",
+      "SQLAlchemy",
+      "PostgreSQL + pgvector",
+      "Celery",
+      "Redis",
+      "LLM APIs",
+    ],
+    industryIds: ["ai-ml", "multi-tenant-saas", "data-engineering"],
+    link: "https://lead-management-system-two-sigma.vercel.app/",
+  },
+  {
+    name: "HealthHub — Health & Wellness Platform with Safe AI Coaching",
+    category: "AI / ML · Healthcare · Backend",
+    description:
+      "Django, Django REST Framework and Next.js platform where users track workouts, nutrition and health readings, then book consultations with clinicians. The AI coaching flow screens every message for medical or emergency requests before it reaches a model and records blocked turns; appointment booking locks the slot in the database so two patients can never reserve the same time. The live LLM provider is a plug-in point.",
+    impact: [
+      "Safety screening before any AI response",
+      "Row-locked booking: no double-booked slots",
+      "Shared service layer for web UI and REST API",
+    ],
+    stack: ["Python", "Django", "Django REST Framework", "Next.js", "PostgreSQL"],
+    industryIds: ["ai-ml", "healthcare"],
+    link: "https://github.com/saimm97/health-hub",
+  },
+  {
+    name: "Ledgerwise — AI-Powered Financial & Audit Management Platform",
+    category: "AI / ML · FinTech · Multi-Tenant SaaS",
+    description:
+      "Multi-tenant finance and workforce platform that replaces spreadsheets for companies: project budgets, expense approvals, invoicing with partial payments, timesheets and payroll, each company's data isolated and every user limited by role (employees, project managers, finance, company admins). The project monthly view shows hours logged, approved expenses, invoiced, received and outstanding in one place; payroll keeps a snapshot of each payslip so history never changes, with PDF payslips and invoices. The core platform runs today; I'm now building the generative AI layer — AI agents for invoicing, finance operations and auditing, and RAG over company financial records — to turn it into a fully automated financial and audit management system.",
+    impact: [
+      "Multi-tenant, role-based finance platform replacing spreadsheets",
+      "Budgets, expenses, invoices, timesheets & payroll in one system",
+      "In progress: AI agents for invoicing, finance & audit + RAG",
+    ],
+    stack: [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Celery",
+      "Redis",
+      "Docker",
+      "WeasyPrint (PDF)",
+      "LangGraph agents (in progress)",
+      "RAG (in progress)",
+    ],
+    industryIds: ["ai-ml", "multi-tenant-saas", "revenue-audit"],
+    link: "https://github.com/saimm97/Ledgerwise",
+  },
 ];
 
 export function projectsByIndustry(industryId: string | null): Project[] {
@@ -328,9 +390,24 @@ export type Product = {
 
 export const products: Product[] = [
   {
+    name: "Ledgerwise",
+    category: "AI · FinTech · Audit",
+    tagline: "AI-powered financial & audit management for multi-company teams — no more spreadsheets.",
+    description:
+      "A multi-tenant platform for budgets, expenses, invoices, timesheets and payroll, with role-based access for every team. The core finance system is running; the AI layer in development adds agents that handle invoicing, finance operations and audits, plus RAG over each company's financial records.",
+    status: "In Development",
+    highlights: [
+      "Multi-tenant finance & workforce platform (running)",
+      "AI agents for invoicing, finance & audit (in development)",
+      "RAG over company financial records (in development)",
+    ],
+    stack: ["Python", "Django", "PostgreSQL", "Celery", "Redis", "Docker", "LangGraph", "RAG"],
+    url: "https://github.com/saimm97/Ledgerwise",
+  },
+  {
     name: "Kilow",
     category: "Healthcare · Mobile",
-    tagline: "Digital weight-loss platform built zero-to-launch — raised $2.5M+.",
+    tagline: "Digital health platform built zero-to-launch — raised $2.5M+.",
     description:
       "Venture health product for Stryber (European venture builder): React Native apps on Python (FastAPI/Flask) APIs and Google Cloud, plus a companion web app owned end-to-end. Shipped from first commit to production; the product went on to raise over $2.5M.",
     status: "Live",
@@ -356,11 +433,11 @@ export const products: Product[] = [
     stack: ["React Native", "Python", "FastAPI", "Flask", "Google Cloud"],
   },
   {
-    name: "AI Career Ops",
+    name: "HireJourney",
     category: "AI / ML · Career Tech",
     tagline: "LLM-powered job discovery, scoring, and application tailoring.",
     description:
-      "A multi-tenant platform that runs the full job-application loop — discover → score → select → tailor → PDF — on a multi-provider LLM layer with JSON-schema-constrained outputs. Evolving to LangGraph orchestration with Postgres + pgvector for semantic candidate↔job matching.",
+      "A multi-tenant platform that starts with résumé-first onboarding — upload a PDF or DOCX, an LLM (Groq, Gemini or OpenAI) extracts experience, education, projects and skills, and the candidate reviews it before it is saved in one transaction — then runs the full job-application loop — discover → score → select → tailor → PDF — on a multi-provider LLM layer with JSON-schema-constrained outputs. Evolving to LangGraph orchestration with Postgres + pgvector for semantic candidate↔job matching.",
     status: "In Development",
     highlights: [
       "Pipeline: discover → score → select → tailor → PDF",
@@ -408,99 +485,42 @@ export type SkillGroup = { title: string; items: string[] };
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: "Programming Languages",
-    items: ["Python", "JavaScript", "TypeScript", "Ruby"],
+    title: "Core — Daily Use",
+    items: ["Python", "FastAPI", "Django", "TypeScript", "React", "Next.js", "PostgreSQL", "LangChain", "LangGraph", "AWS", "Docker"],
   },
   {
-    title: "Backend Frameworks",
+    title: "AI & LLM Engineering",
     items: [
-      "Django",
-      "FastAPI",
-      "Flask",
-      "Express.js",
-      "Ruby on Rails",
-      "Django REST Framework",
-      "GraphQL API",
-    ],
-  },
-  {
-    title: "Frontend Frameworks",
-    items: [
-      "ReactJS",
-      "NextJS",
-      "React Native",
-      "Redux",
-      "VueJS",
-      "HTML5",
-      "Tailwind CSS",
-    ],
-  },
-  {
-    title: "AI & Machine Learning",
-    items: [
-      "Large Language Models (LLMs)",
-      "OpenAI",
-      "Recommendation System",
-      "LLM Integration",
+      "Multi-Agent Orchestration (LangGraph)",
+      "AI Agents & Tool Calling",
       "Retrieval-Augmented Generation (RAG)",
-      "LangChain",
-      "LangGraph",
-      "AI Agents",
+      "OpenAI, Claude & Gemini APIs",
+      "Multi-Provider Fallback",
+      "Structured Outputs",
+      "Embeddings & pgvector",
+      "Semantic Search",
+      "LLM Evaluation",
+      "Human-in-the-Loop Workflows",
       "Prompt Engineering",
       "Token/Context Optimization",
-      "Vector Search",
-      "Embeddings",
-      "Semantic Search",
-      "Neural Networks (ANN)",
-      "Convolutional Neural Networks (CNN)",
-      "Recurrent Neural Networks (RNN)",
-      "Supervised & Unsupervised Learning",
-      "Feature Engineering",
+      "Recommendation Systems",
     ],
+  },
+  {
+    title: "Backend & Data",
+    items: ["Django REST Framework", "Flask", "Celery", "Redis", "REST & GraphQL APIs", "Snowflake", "Elasticsearch", "ETL Pipelines", "Multi-Tenant Architecture"],
+  },
+  {
+    title: "Frontend",
+    items: ["React Native", "Redux", "Tailwind CSS"],
   },
   {
     title: "Cloud & DevOps",
-    items: [
-      "AWS",
-      "S3",
-      "GCP",
-      "EC2",
-      "RDS",
-      "SQS",
-      "IAM",
-      "Docker",
-      "Kubernetes",
-      "CI/CD Pipelines",
-      "Jenkins",
-      "CircleCI",
-      "GitHub Actions",
-      "Cloud Deployment",
-    ],
+    items: ["AWS (ECS/EKS, S3, EC2, RDS, SQS, IAM)", "GCP", "Kubernetes", "GitHub Actions", "CI/CD", "Datadog", "Sentry"],
   },
   {
-    title: "Architecture",
-    items: [
-      "Microservices Architecture",
-      "Event-Driven Systems",
-      "Distributed Systems",
-      "Asynchronous Processing",
-      "Message Queues",
-      "High-Concurrency Systems",
-      "Multi-Tenant Architecture",
-      "Scalable Backend Systems",
-    ],
-  },
-  {
-    title: "Tools & Collaboration",
-    items: [
-      "Git",
-      "Bitbucket",
-      "JIRA",
-      "Agile/Scrum",
-      "Code Reviews",
-      "Technical Documentation",
-      "SDLC",
-    ],
+    title: "Familiar",
+    items: ["Ruby on Rails", "Express.js", "Node.js/NestJS", "VueJS", "Jenkins", "CircleCI", "Classical ML (supervised/unsupervised)", "Neural Networks (ANN, CNN, RNN)", "Feature Engineering"],
   },
 ];
 
@@ -529,7 +549,7 @@ export type Achievement = {
 export const achievements: Achievement[] = [
   {
     value: "$40M+",
-    label: "Revenue uncovered",
+    label: "Unpaid commissions identified",
     description:
       "Built an AI auditing engine that found $40M+ in unpaid commissions across a decade of MLS transaction data.",
   },
@@ -618,7 +638,7 @@ export const principles: { title: string; description: string }[] = [
   {
     title: "Outcomes over output",
     description:
-      "I align engineering work to measurable business outcomes — uncovering $40M+ in revenue, reducing defects by 75%, and shaving release cycles by 30%.",
+      "I align engineering work to measurable business outcomes — identifying $40M+ in unpaid commissions, reducing defects by 75%, and shaving release cycles by 30%.",
   },
   {
     title: "Pragmatic architecture",
@@ -651,3 +671,14 @@ export const socialLinks: {
 
 export const educationIcon = GraduationCap;
 export const industryIcon = Building2;
+
+/** One-line list of older engagements shown under Projects. */
+export const earlierWork: string[] = [
+  "MarsHub — enterprise localization platform (70+ file types, ~25 translation engines)",
+  "GoMoment — hotel guest messaging that turns requests into service tasks",
+  "StackShare — developer tech-stack community",
+  "20Miles — Rails + React CRM with Salesforce & NowCerts integrations",
+  "AtlasX — commercial real-estate deal management",
+  "Blue Collar Portal — job platform for skilled workers",
+  "AI e-commerce marketplace — catalog, search, Stripe checkout & recommendations",
+];

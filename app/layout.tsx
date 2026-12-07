@@ -25,7 +25,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://saimmalik.dev";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://saimmalik.site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -36,7 +36,11 @@ export const metadata: Metadata = {
   description: profile.tagline,
   keywords: [
     "Saim Malik",
+    "Senior AI Engineer",
     "Senior Full Stack Engineer",
+    "LLM Engineer",
+    "LangGraph",
+    "Multi-Agent Systems",
     "Python",
     "Django",
     "FastAPI",

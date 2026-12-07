@@ -12,7 +12,7 @@ export function Achievements() {
       tone="contrast"
       eyebrow="By the numbers"
       title={<>Outcomes that moved the needle</>}
-      description="Measurable impact across six years — revenue discovery, venture launches, and engineering velocity."
+      description="Measurable impact across seven years — revenue discovery, venture launches, and engineering velocity."
     >
       <div className="grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
         {achievements.map((a, i) => (

@@ -12,7 +12,7 @@ export function Contact() {
       id="contact"
       eyebrow="Contact"
       title={<>Let&rsquo;s build something great together</>}
-      description="I'm currently open to senior and lead engineering roles, advisory engagements, and select consulting work. Overlaps US mornings / EU afternoons — book a 30-minute call or reach out directly."
+      description="I'm open to remote senior / lead AI engineering roles (full-time or contract) and visa-sponsored roles in the UK, EU and UAE. Full UK hours and US-morning overlap — book a 30-minute call or reach out directly."
     >
       <motion.div
         initial="hidden"

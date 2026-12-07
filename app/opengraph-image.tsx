@@ -144,7 +144,7 @@ export default function OpengraphImage() {
             <span style={{ color: "#475569" }}>·</span>
             <span>AWS</span>
           </div>
-          <div style={{ display: "flex" }}>saimmalik.dev</div>
+          <div style={{ display: "flex" }}>saimmalik.site</div>
         </div>
       </div>
     ),

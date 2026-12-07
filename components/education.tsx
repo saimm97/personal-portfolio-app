@@ -11,7 +11,7 @@ export function Education() {
       id="education"
       eyebrow="Education"
       title={<>Academic background</>}
-      description="Formal training in Computer Science, complemented by 6+ years of hands-on engineering."
+      description="Formal training in Computer Science, complemented by 7+ years of hands-on engineering."
     >
       <div className="max-w-2xl space-y-8 border-t border-border/60 pt-10">
         {education.map((item, i) => (

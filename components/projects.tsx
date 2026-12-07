@@ -2,6 +2,7 @@
 
 import { useCallback, useMemo } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { earlierWork } from "@/lib/data";
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { Section, fadeUp } from "@/components/section";
@@ -243,6 +244,14 @@ export function Projects() {
       description="Problem, architecture, and business outcome — filter by industry to find work closest to your domain."
     >
       <ProjectsContentInner />
+      <div className="mt-14 border-t border-border/50 pt-6">
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">
+          Earlier work
+        </p>
+        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+          {earlierWork.join(" · ")}
+        </p>
+      </div>
     </Section>
   );
 }
