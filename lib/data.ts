@@ -157,7 +157,7 @@ export const experiences: Experience[] = [
     achievements: [
       "Built and scaled multi-tenant SaaS platforms in Django + PostgreSQL on AWS, designing the API layer and async processing backbone.",
       "Shipped LLM-powered features — RAG assistants, intelligent search, and workflow automation — from prototype to production.",
-      "Built AI agent workflows and LLM-driven pipelines using LangChain/LangGraph, powering an AI career platform for job discovery, scoring, resume optimization, application tailoring, and interview-preparation generation across multiple LLM providers with schema-constrained outputs.",
+      "Built AI agent workflows and LLM-driven pipelines using LangChain/LangGraph, powering HireJourney, an AI career platform for job discovery, scoring, resume optimization, application tailoring, and interview-preparation generation across multiple LLM providers with schema-constrained outputs.",
       "Cut production defects 75% by tightening CI/CD, review standards, and test discipline.",
       "Led a team of 10+ engineers across architecture, delivery, code review, and production support.",
       "Client engagement via Stryber (European venture builder) — Remote · (2023–2025)",
@@ -224,7 +224,7 @@ export const projects: Project[] = [
     name: "Neighborhoods.com — Real-Estate Data Platform",
     category: "Real Estate · Data Engineering · AI Audit",
     description:
-      "Distributed microservices-based data platform ingesting 100+ MLS feeds and public datasets into a Snowflake data warehouse. Large-scale ETL pipelines process millions of structured and semi-structured records; a property recommendation engine uses Neural Collaborative Filtering and item/user-based k-NN over implicit signals (views, saves, clicks, inquiries), with cold-start via onboarding interest profiles. An agent auditing pipeline analyzes a decade of transaction data using MLS-to-parcel linkage (ID, date-proximity, price-similarity) to detect unreported deal closures, identifying $40M+ in unpaid commissions — with Django & FastAPI APIs, Celery + Redis async processing, multi-tenant RBAC, React dashboards, and Dockerized AWS deployments.",
+      "Distributed microservices-based data platform ingesting 100+ MLS feeds and public datasets into a Snowflake data warehouse. Large-scale ETL pipelines process millions of structured and semi-structured records; a property recommendation engine uses Neural Collaborative Filtering and item/user-based k-NN over implicit signals (views, saves, clicks, inquiries), with cold-start via onboarding interest profiles. An auditing pipeline analyzes a decade of transaction data using MLS-to-parcel linkage (ID, date-proximity, price-similarity) to detect unreported deal closures, identifying $40M+ in unpaid commissions — with Django & FastAPI APIs, Celery + Redis async processing, multi-tenant RBAC, React dashboards, and Dockerized AWS deployments.",
     impact: [
       "$40M+ unpaid commissions identified",
       "100+ MLS & public feeds into Snowflake",

@@ -11,7 +11,7 @@ export function Experience() {
       id="experience"
       tone="muted"
       eyebrow="Experience"
-      title={<>Six years of leading and shipping at scale</>}
+      title={<>Seven years of leading and shipping at scale</>}
       description="Roles where I've owned architecture, mentored engineers, and delivered measurable business outcomes."
     >
       <ol className="relative space-y-14 border-l border-border/70 pl-6 md:pl-10">
